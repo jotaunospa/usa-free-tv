@@ -1,22 +1,22 @@
 {
-  "channels": 1528,
-  "streams": 2421,
+  "channels": 1506,
+  "streams": 2401,
   "multi_source_channels": 496,
   "channels_by_provider": {
     "pluto": 413,
     "samsung": 544,
-    "tubi": 172,
-    "roku": 182,
+    "tubi": 170,
+    "roku": 181,
     "plex": 628,
     "freetv": 13,
-    "iptvorg": 414
+    "iptvorg": 395
   },
   "channels_by_genre": {
-    "News": 75,
+    "News": 74,
     "Local": 53,
     "Sports": 114,
     "Movies": 120,
-    "Entertainment": 429,
+    "Entertainment": 410,
     "Comedy": 69,
     "Drama": 84,
     "Reality": 134,
@@ -26,14 +26,14 @@
     "Documentaries": 60,
     "Lifestyle": 114,
     "Music": 96,
-    "Faith": 68,
+    "Faith": 66,
     "Shopping": 5
   },
   "channels_by_theme": {
-    "Watch Without VPN": 551,
+    "Watch Without VPN": 528,
     "Popular Free Channels": 231,
-    "Series 24/7": 237,
-    "News 24/7": 75,
+    "Series 24/7": 243,
+    "News 24/7": 74,
     "Sports": 114,
     "Movies": 120,
     "True Crime": 72,

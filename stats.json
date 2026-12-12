@@ -1,22 +1,22 @@
 {
-  "channels": 1499,
-  "streams": 2398,
+  "channels": 1523,
+  "streams": 2426,
   "multi_source_channels": 496,
   "channels_by_provider": {
     "pluto": 419,
-    "samsung": 544,
-    "tubi": 170,
+    "samsung": 541,
+    "tubi": 175,
     "roku": 182,
-    "plex": 621,
+    "plex": 640,
     "freetv": 13,
-    "iptvorg": 393
+    "iptvorg": 396
   },
   "channels_by_genre": {
-    "News": 72,
-    "Local": 52,
+    "News": 74,
+    "Local": 54,
     "Sports": 117,
     "Movies": 120,
-    "Entertainment": 400,
+    "Entertainment": 419,
     "Comedy": 70,
     "Drama": 85,
     "Reality": 135,
@@ -25,18 +25,18 @@
     "Kids": 79,
     "Documentaries": 60,
     "Lifestyle": 115,
-    "Music": 96,
+    "Music": 97,
     "Faith": 66,
     "Shopping": 5
   },
   "channels_by_theme": {
-    "Watch Without VPN": 530,
+    "Watch Without VPN": 533,
     "Popular Free Channels": 233,
-    "Series 24/7": 179,
-    "News 24/7": 72,
+    "Series 24/7": 245,
+    "News 24/7": 74,
     "Sports": 117,
     "Movies": 120,
-    "True Crime": 72,
+    "True Crime": 73,
     "Comedy": 70,
     "Kids & Family": 79,
     "Anime & Gaming": 25,
@@ -44,7 +44,7 @@
     "History, Science & Nature": 77,
     "Food & Home": 70,
     "Westerns & Classic TV": 64,
-    "Music": 96,
-    "Local News": 52
+    "Music": 97,
+    "Local News": 54
   }
 }
